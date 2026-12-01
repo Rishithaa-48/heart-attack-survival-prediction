@@ -5,7 +5,6 @@
 
 **Authors:** Rishithaa Maligireddy, Ananya Gandla, Jayaprakash Vemuri
 
-<img src="images/best-paper-certificate.png" width="600" alt="Best Paper Award certificate, AICCoNS 2026">
 
 ## Summary
 Machine learning models that forecast one-year survival in heart attack patients from clinical data, as a step toward supporting earlier, better-informed treatment decisions.
