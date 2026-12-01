@@ -4,7 +4,6 @@
 🏆 **Best Paper Award**, Second International Conference on Artificial Intelligence, Computation, Communication and Network Security (AICCoNS 2026), University of Wollongong in Dubai, 28–30 April 2026
 
 **Authors:** Rishithaa Maligireddy, Ananya Gandla, Jayaprakash Vemuri
-**Paper:** [Add the proceedings link or DOI once available]
 
 <img src="images/best-paper-certificate.png" width="600" alt="Best Paper Award certificate, AICCoNS 2026">
 
